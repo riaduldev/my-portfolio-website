@@ -22,23 +22,53 @@ const skillCategories = [
       "Node.js",
       "Express.js",
       "MongoDB",
-      "REST API Integration",
+      "REST APIs",
+      "JWT Authentication",
       "Server Actions",
     ],
   },
   {
-    title: "Auth, UI & Tools",
+    title: "Authentication, UI & Tools",
     skills: [
       "Better Auth",
       "Git & GitHub",
       "daisyUI & HeroUI",
       "Responsive Design",
-      "Vercel / Netlify",
+      "Vercel & Netlify",
     ],
   },
 ];
 
 const projects = [
+  {
+    title: "HireLoop",
+    category: "Full-Stack • Job Portal & Recruitment Platform",
+    featured: true,
+    description:
+      "A full-stack job portal and recruitment platform that connects job seekers with recruiters. Users can explore job opportunities, apply for positions, manage applications, and streamline the recruitment process through dedicated role-based dashboards.",
+    highlights: [
+      "Secure authentication with JWT and role-based access control",
+      "Dedicated dashboards for Job Seekers, Recruiters and Admins",
+      "Complete job posting management with CRUD operations",
+      "Advanced job search, filtering, sorting and pagination",
+      "Job application tracking and recruiter management system",
+    ],
+    image: "/image/hireloop-client.png",
+    live: "https://hireloop-client-ruby.vercel.app",
+    github: "https://github.com/riaduldev/hireloop-client",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "JWT",
+      "REST API",
+      "shadcn/ui",
+    ],
+  },
   {
     title: "StudioSpace",
     category: "Full-Stack • Creative Studio Booking Platform",
