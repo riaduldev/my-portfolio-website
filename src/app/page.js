@@ -215,6 +215,7 @@ const projects = [
 const socialLinks = [
   { name: "GitHub", href: "https://github.com/riaduldev" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/riaduldev365" },
+  { name: "WhatsApp", href: "https://wa.me/8801864012551", target: "_blank", rel: "noopener noreferrer" },
 ];
 
 export default function Home() {
@@ -309,8 +310,8 @@ export default function Home() {
                 <a
                   key={social.name}
                   href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={social.target}
+                  rel={social.rel}
                   className="font-medium transition hover:text-violet-400"
                 >
                   {social.name} ↗
@@ -643,8 +644,8 @@ export default function Home() {
             <a
               key={social.name}
               href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={social.target}
+              rel={social.rel}
               className="transition hover:text-violet-400"
             >
               {social.name} ↗

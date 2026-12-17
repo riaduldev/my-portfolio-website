@@ -17,16 +17,14 @@ No test script is defined in `package.json`.
 
 - **App router**: `src/app/` — page.js (home), layout.js, not-found.jsx
 - **Components**: `src/components/` — Navbar.jsx, Marquee.jsx
-- **Data**: Projects and skills are hardcoded in `src/app/page.js`
+- **Data**: Projects, skills, and social links are defined as JS objects in `src/app/page.js` and rendered dynamically. Add new projects/edit skills by editing `page.js`.
 - **Build output**: `.next/` — do not edit directly
 
 ## Conventions & quirks
 
-- **Tailwind CSS v4**: Config is in `src/app/globals.css` via `@import "tailwindcss"`, `@plugin "daisyui"`, and `@theme` block for fonts. No separate `tailwind.config.js`.
+- **Tailwind CSS v4**: Config lives in `src/app/globals.css` via `@import "tailwindcss"`, `@plugin "daisyui"`, and `@theme` block for fonts. No separate `tailwind.config.js`; `[turbopack]` rules in `next.config.mjs` process CSS.
 - **Fonts**: `Plus_Jakarta_Sans` (heading) and `Inter` (sans) loaded from Google Fonts via `next/font` in `layout.js`.
-- **CSS loading**: `@tailwindcss/turbopack` rule in `next.config.mjs` enables CSS processing in Turbopack.
 - **No TypeScript compile step** — `tsc` is not in `package.json`. ESLint handles linting only.
-- **Data-driven UI**: Project data, skill categories, and social links are defined as JS objects in `page.js` and rendered dynamically. Adding new projects/edit skills requires editing `page.js`.
 - **Better Auth & MongoDB** appear in project descriptions but no backend code exists in this repo — it's a static portfolio frontend.
 
 ## Frequently needed
@@ -35,7 +33,7 @@ No test script is defined in `package.json`.
 - Edit `src/components/Navbar.jsx` to change nav links
 - Edit `src/app/layout.js` to change metadata or fonts
 - Edit `src/app/globals.css` for Tailwind/daisyui theming
-- Images referenced via `/image/...` paths — ensure they exist in `public/image/` or the reference will break
+- Images referenced via `/image/...` — ensure they exist in `public/image/` or the reference will break
 
 ## What to verify before committing
 
