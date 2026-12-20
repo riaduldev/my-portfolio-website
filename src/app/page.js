@@ -41,6 +41,37 @@ const skillCategories = [
 
 const projects = [
   {
+  title: "Car Wash System",
+  category: "Full-Stack • Car Wash Booking & Management Platform",
+  featured: true,
+  description:
+    "A full-stack car wash booking and management platform that connects customers with car wash service providers. Users can explore services, book appointments, make secure online payments, and manage bookings through dedicated role-based dashboards for customers, branch managers, and administrators.",
+  highlights: [
+    "Secure authentication with Better Auth, JWT and role-based access control",
+    "Three dedicated dashboards for Customers, Branch Managers and Admins",
+    "Complete car wash service management with CRUD operations",
+    "Service discovery with branch-based filtering and comparison",
+    "Online booking and secure payment integration with Stripe Checkout",
+  ],
+  image: "/image/car-wash-client.png",
+  live: "https://car-wash-system-client.vercel.app",
+  github: "https://github.com/riaduldev/car-wash-system-client",
+  tech: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "JWT",
+    "Stripe",
+    "REST API",
+    "shadcn/ui",
+  ],
+},
+  {
     title: "HireLoop",
     category: "Full-Stack • Job Portal & Recruitment Platform",
     featured: true,
