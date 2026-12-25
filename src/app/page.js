@@ -41,6 +41,37 @@ const skillCategories = [
 
 const projects = [
   {
+  title: "FixMate",
+  category: "Full-Stack • Device & Home-Appliance Repair Marketplace",
+  featured: true,
+  description:
+    "A full-stack device and home-appliance repair marketplace connecting customers with verified technicians and administrators. Users can browse approved services, request repairs, message technicians, pay via Stripe after completion, download PDF invoices, and manage workflows across role-based dashboards.",
+  highlights: [
+    "Better Auth sessions with Google OAuth, JWKS/JWT verification, and role-based access control",
+    "Three dedicated dashboards for Customers, Technicians, and Administrators",
+    "Service catalog with URL-synced filtering, sorting, pagination, favorites, and reviews",
+    "Booking lifecycle tracking with real-time messaging and unread notifications",
+    "Idempotent Stripe Checkout payments with webhook verification and PDF invoices",
+  ],
+  image: "/image/fixmate-client.png",
+  live: "https://fix-mate-client-fawn.vercel.app",
+  github: "https://github.com/riaduldev/fixmate-client",
+  tech: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "JWT",
+    "Stripe",
+    "REST API",
+    "shadcn/ui",
+  ],
+},
+  {
   title: "Car Wash System",
   category: "Full-Stack • Car Wash Booking & Management Platform",
   featured: true,
