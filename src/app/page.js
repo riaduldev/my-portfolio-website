@@ -53,7 +53,7 @@ const projects = [
     "Booking lifecycle tracking with real-time messaging and unread notifications",
     "Idempotent Stripe Checkout payments with webhook verification and PDF invoices",
   ],
-  image: "/image/fixmate-client.png",
+  image: "/image/fix-mate-client.png",
   live: "https://fix-mate-client-fawn.vercel.app",
   github: "https://github.com/riaduldev/fixmate-client",
   tech: [
